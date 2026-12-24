@@ -1351,7 +1351,7 @@ const post={ex:.8,bloom:.1};{
   c=mix(c*12.92,1.055*pow(c,vec3(1./2.4))-.055,step(.0031308,c));float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l),c,1.1);c=mix(c,c*c*(3.-2.*c),.16);
   vec2 q=u-.5;c*=1.-dot(q,q)*.34;c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)/255.;gl_FragColor=vec4(c,1.);}`,{t:u(null),o:u(null),b:u(null),ex:u(1),bs:u(0),on:u(1),px:u(new T.Vector2())});
  post.size=()=>{const v=R.getDrawingBufferSize(new T.Vector2()),w=v.x,h=v.y;for(const r of[A,O,O2,B1,B2])if(r){r.depthTexture&&r.depthTexture.dispose();r.dispose()}
-  const op={minFilter:T.LinearFilter,magFilter:T.LinearFilter,type:T.HalfFloatType,format:T.RGBAFormat,stencilBuffer:false};A=new T.WebGLMultisampleRenderTarget(w,h,op);A.samples=hi?4:2;if(hi)A.depthTexture=new T.DepthTexture(w,h,T.UnsignedIntType);
+  const op={minFilter:T.LinearFilter,magFilter:T.LinearFilter,type:T.HalfFloatType,format:T.RGBAFormat,stencilBuffer:false};A=new T.WebGLMultisampleRenderTarget(w,h,op);A.samples=hi?4:2;A.depthTexture=new T.DepthTexture(w,h,T.UnsignedIntType);/* 24 bits también en ligera: con 16 el césped y las calles se pierden de lejos */
   const a=w>>1,b=h>>1;O=new T.WebGLRenderTarget(a,b,lp);O2=new T.WebGLRenderTarget(a,b,lp);B1=new T.WebGLRenderTarget(w>>2,h>>2,lp);B2=new T.WebGLRenderTarget(w>>2,h>>2,lp)};
  const go=(m,to)=>{q.material=m;R.setRenderTarget(to);R.render(sc,cam2)};
  post.draw=()=>{R.info.reset();R.setRenderTarget(A);R.clear();R.render(S,cam);post.tri=R.info.render.triangles;post.calls=R.info.render.calls;const w=A.width,h=A.height;
