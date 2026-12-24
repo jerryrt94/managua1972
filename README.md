@@ -6,7 +6,9 @@ Es una maqueta interpretativa, no un plano histórico: sirve para orientarse y r
 
 ## Cómo abrirla
 
-Abre `Managua, diciembre de 1972.html` en un navegador moderno. No hay que instalar nada.
+En línea: <https://jerryrt94.github.io/managua1972/>
+
+También puedes descargar `index.html` y abrirlo en un navegador moderno. No hay que instalar nada.
 
 Necesita conexión a internet, porque carga Three.js y la tipografía Jost desde la web.
 
