@@ -34,6 +34,7 @@ Otros botones:
 ## Qué incluye
 
 - Catedral de Santiago, Palacio Nacional, Plaza de la República y Teatro Nacional Rubén Darío
+- Parque Darío con el monumento al poeta y el obelisco
 - Avenida Roosevelt con sus adornos de Navidad
 - Banco de América, Banco Central y los mercados Central y San Miguel
 - Diario La Prensa y Teatro Margot
